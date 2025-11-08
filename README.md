@@ -51,8 +51,8 @@ The submission must include your code, and a README.md file describing:
 
 ## ⏰ Deadlines
 
-Submission deadline: November 21, 2025 – 00:00 UTC
-Winners announced: November 22, 2025 (coinciding with the end of Ethereum DevConnect)
+Submission deadline: December 10, 2025 – 00:00 UTC
+Winners announced: December 11, 2025.
 
 ## 🧮 Evaluation Criteria
 
